@@ -1,0 +1,543 @@
+{
+  "homepage": {
+    "meta": {
+      "title": "Klopino — Dobra hrana ne završava u kanti",
+      "description": "Rezerviši kese iznenađenja iz lokalnih pekara, restorana i kafića bar upola jeftinije — plaćaš i preuzimaš na licu mesta, u lokalu."
+    },
+    "nav": {
+      "howItWorks": "Kako radi",
+      "app": "Aplikacija",
+      "forVenues": "Za restorane",
+      "cta": "Postanite partner",
+      "menuLabel": "Meni"
+    },
+    "hero": {
+      "eyebrow": "Spasi obrok · plati u lokalu",
+      "titleLine1": "Dobra hrana",
+      "titleLine2": "ne završava",
+      "titleLine3": "u kanti.",
+      "paragraph": "Pekare, restorani i kafići pred zatvaranje spakuju ono što nije prodato u kesu iznenađenja. Ti je rezervišeš, platiš na licu mesta i pokupiš.",
+      "ctaPrimary": "Postanite partner",
+      "ctaSecondary": "Pogledaj kako radi",
+      "phone": {
+        "alt": "Ekran aplikacije: ponude u blizini",
+        "stickerReserved": "Rezervisano"
+      }
+    },
+    "ticker": {
+      "items": {
+        "1": "Plaćaš u lokalu, ne u aplikaciji",
+        "2": "Kesa bar upola jeftinija",
+        "3": "Bez pretplate",
+        "4": "Rezervacija u dva dodira",
+        "5": "Bez dostave — preuzimaš u lokalu"
+      }
+    },
+    "problem": {
+      "titleLine1": "U 21h hrana je i dalje dobra.",
+      "titleLine2": "Samo nema kome da se proda.",
+      "quote": "Nije problem u kvalitetu. Problem je u satu.",
+      "receipt": {
+        "header": "Kraj smene",
+        "items": {
+          "1": "Pogačica sa sirom",
+          "2": "Burek",
+          "3": "Kifla",
+          "4": "Krofna sa džemom"
+        },
+        "total": "Ukupno {{count}} komada",
+        "toBin": "→ u kese"
+      }
+    },
+    "story": {
+      "eyebrow": "Kako radi",
+      "title": "Put jedne kese",
+      "note": "Klikni na stanicu ili pusti da ide sama.",
+      "stepCounter": "{{index}} / {{count}}",
+      "steps": {
+        "1": {
+          "title": "Ostalo je peciva",
+          "text": "Sat i po do zatvaranja. U vitrini još {{count}} komada — sve pečeno tog jutra.",
+          "chipLabel": "U vitrini",
+          "chipValue": "{{count}} komada"
+        },
+        "2": {
+          "title": "Kesa ide na Klopino",
+          "text": "Tri polja u panelu lokala: koliko kesa, po kojoj ceni, u kom terminu se preuzima.",
+          "chipLabel": "Objavljeno",
+          "chipValue": "3 kese · {{price}}"
+        },
+        "3": {
+          "title": "Neko je vidi",
+          "text": "Miloš otvori aplikaciju na putu s posla. Kesa je {{distance}} m od njega.",
+          "chipLabel": "Udaljenost",
+          "chipValue": "{{distance}} m"
+        },
+        "4": {
+          "title": "Rezervisano",
+          "text": "Dva dodira. Novac ne ide nama — plaća se u pekari, kad dođe po kesu.",
+          "chipLabel": "Kod"
+        },
+        "5": {
+          "title": "Preuzeto na kasi",
+          "text": "Pokaže kod, uzme kesu, plati. Ana u panelu označi rezervaciju kao preuzetu.",
+          "chipLabel": "Trajanje",
+          "chipValue": "~1 minut"
+        },
+        "6": {
+          "title": "Vitrina prazna",
+          "text": "Pekara je zaradila, Miloš je večerao, vitrina je prazna.",
+          "chipLabel": "U vitrini",
+          "chipValue": "0 komada"
+        }
+      }
+    },
+    "appSection": {
+      "eyebrow": "Aplikacija",
+      "title": "Dva dodira i kesa je tvoja.",
+      "benefits": {
+        "1": {
+          "title": "Cena bez računice",
+          "text": "Cele cifre, bez decimala. Kesa je uvek bar upola jeftinija."
+        },
+        "2": {
+          "title": "Sve u komšiluku",
+          "text": "Sortirano po blizini i po tome koliko još ima vremena do zatvaranja."
+        },
+        "3": {
+          "title": "Kesa iznenađenja",
+          "text": "Znaš lokal i vrednost — ne uvek i šta je tačno unutra. To je pola zabave."
+        },
+        "4": {
+          "title": "Platiš tek na licu mesta",
+          "text": "Aplikacija samo rezerviše. Ako ne stigneš, otkažeš u jednom dodiru."
+        }
+      },
+      "phone": {
+        "alt": "Ekran aplikacije: aktivna rezervacija sa kodom za preuzimanje",
+        "stickerNoCard": "bez kartice",
+        "stickerLastBag": "još 1 kesa"
+      }
+    },
+    "collage": {
+      "titleLine1": "Iz današnje vitrine.",
+      "titleLine2": "Ovo je večera.",
+      "paragraph": "Isti dan, ista kuhinja, isti recept kao ono što je prodato u podne. Jedina razlika je sat na zidu.",
+      "sticker": "pred zatvaranje",
+      "alts": {
+        "1": "Brunch tanjir",
+        "2": "Kolači",
+        "3": "Glavno jelo",
+        "4": "Kafa"
+      }
+    },
+    "venues": {
+      "eyebrow": "Za restorane",
+      "title": "Kraj dana više nije trošak.",
+      "paragraph": "Objavljivanje traje pola minuta, naplata ide preko vaše kase, a po kesu često dođe neko ko kod vas nikada nije ušao.",
+      "morph": {
+        "header": "Isti tanjir, tri koraka",
+        "states": {
+          "1": {
+            "label": "Ostalo u vitrini",
+            "note": "6 pogačica, 4 bureka, 9 kifli, 5 krofni"
+          },
+          "2": {
+            "label": "Kesa na Klopinu",
+            "note": "Objavljena u {{time}} · {{price}} · preuzimanje {{pickupTime}}"
+          },
+          "3": {
+            "label": "Gost u lokalu",
+            "note": "{{name}} · kod {{code}} · plaćeno na kasi"
+          }
+        }
+      },
+      "cta": "Postanite partner",
+      "panel": {
+        "title": "Panel lokala",
+        "stats": {
+          "published": {
+            "label": "Objavljeno",
+            "unit": "kese"
+          },
+          "reserved": {
+            "label": "Rezervisano"
+          },
+          "revenue": {
+            "label": "Danas na kasi"
+          }
+        },
+        "reservationsLabel": "Rezervacije · {{window}}",
+        "statusCollected": "Preuzeto {{time}}",
+        "statusWaiting": "Čeka preuzimanje",
+        "emptySlot": "1 kesa još slobodna",
+        "editOffer": "Uredi ponudu"
+      }
+    },
+    "cta": {
+      "lead": "Hrana je već napravljena, već plaćena i i dalje dobra.",
+      "title": "Fali joj samo neko ko će je pojesti.",
+      "primary": "Preuzmi aplikacije",
+      "secondary": "Postanite partner",
+      "finePrint": "Aplikacija za iOS i Android · besplatna za kupce"
+    },
+    "footer": {
+      "tagline": "„Dobra hrana ne završava u kanti.\"",
+      "productHeading": "Proizvod",
+      "companyHeading": "Kompanija",
+      "appHeading": "Aplikacija",
+      "linkHowItWorks": "Kako radi",
+      "linkApp": "Aplikacija",
+      "linkForVenues": "Za restorane",
+      "linkContact": "Kontakt",
+      "linkTerms": "Uslovi korišćenja",
+      "appStoreUnpublished": "App Store · nije objavljeno",
+      "googlePlayUnpublished": "Google Play · nije objavljeno",
+      "location": "Beograd, Srbija"
+    }
+  },
+  "partnersPage": {
+    "meta": {
+      "title": "Klopino za partnere — Kraj dana više nije trošak",
+      "description": "Prodaj višak sa kraja dana kao kese iznenađenja: ti odrediš cenu, količinu i termin, gost plaća na tvojoj kasi — naknada samo za preuzete kese."
+    },
+    "nav": {
+      "badge": "za partnere",
+      "linkBill": "Račun",
+      "linkGuests": "Novi gosti",
+      "linkHow": "Kako radi",
+      "linkRisk": "Rizik",
+      "cta": "Postani partner",
+      "menuLabel": "Meni"
+    },
+    "hero": {
+      "eyebrow": "Pekare · restorani · kafići · lanci",
+      "titleLine1": "Kraj dana više",
+      "titleLine2": "nije trošak.",
+      "leadBefore": "Hrana koja ti ostane na kraju dana",
+      "leadBold": "već je plaćena",
+      "leadAfter": "— sastojci, rad, struja, priprema. Objavi je na Klopinu, naplati na svojoj kasi i pusti nove goste da tvoju hranu prvi put probaju.",
+      "ctaPrimary": "Postani partner",
+      "ctaSecondary": "Kako radi Klopino",
+      "trust1Bold": "Ti određuješ",
+      "trust1Rest": "cenu, količinu i termin.",
+      "trust2Bold": "Naplaćuješ sam",
+      "trust2Rest": "— novac ide na tvoju kasu.",
+      "photo": {
+        "alt": "Hrana pred kraj smene",
+        "caption": "kraj smene",
+        "title": "Ostalo je {{count}} komada peciva"
+      },
+      "chain": {
+        "title": "Šta se dalje dešava",
+        "cells": {
+          "1": {
+            "label": "1 · Ostalo",
+            "value": "{{count}} kom."
+          },
+          "2": {
+            "label": "2 · Klopino",
+            "value": "{{count}} kese"
+          },
+          "3": {
+            "label": "3 · Gost",
+            "value": "u lokalu"
+          },
+          "4": {
+            "label": "4 · Na kasi",
+            "value": "plaćeno"
+          }
+        },
+        "captions": {
+          "1": "Pred zatvaranje ti ostane roba koju si već platio.",
+          "2": "U panelu je spakuješ u kese — ti biraš broj, cenu i termin.",
+          "3": "Neko iz kraja je rezerviše i dolazi po nju kod tebe.",
+          "4": "Plaća na tvojoj kasi. Umesto nule, u kasi je novac — i novi gost."
+        }
+      }
+    },
+    "hook": {
+      "eyebrow": "01 — Račun koji već postoji",
+      "titleLine1": "Ono što baciš,",
+      "titleLine2": "već si platio.",
+      "lead": "Neprodata hrana nije neutralna. U njoj su sastojci, plaćen rad, struja, priprema i zakup — sve to je već izašlo iz kase. Kada završi u kanti, od tog troška se ne vraća ništa.",
+      "cost": {
+        "label": "Trošak je već napravljen",
+        "items": {
+          "1": "Sastojci",
+          "2": "Sati rada tvojih ljudi",
+          "3": "Struja, gas, peć",
+          "4": "Zakup i oprema"
+        },
+        "total": "Sve plaćeno pre nego što je hrana izašla iz kuhinje."
+      },
+      "outcomes": {
+        "label": "Tri ishoda za isti tanjir",
+        "rows": {
+          "1": {
+            "title": "Prodato u toku dana",
+            "note": "Redovna cena, redovan gost.",
+            "value": "puna cena"
+          },
+          "2": {
+            "title": "Bačeno u 22h",
+            "note": "Trošak ostaje, prihoda nema."
+          },
+          "3": {
+            "title": "Prodato kroz Klopino",
+            "note": "Deo troška se vraća — i dobijaš gosta.",
+            "value": "tvoja cena"
+          }
+        }
+      },
+      "calculator": {
+        "title": "Izračunaj sa svojim brojevima",
+        "question": "Koliko ti kesa ostane u prosečnom danu?",
+        "bagsLabel": "Kese dnevno",
+        "bagsValueText_one": "{{count}} kesa",
+        "bagsValueText_few": "{{count}} kese",
+        "bagsValueText_many": "{{count}} kesa",
+        "bagsValueText_other": "{{count}} kesa",
+        "priceLabel": "Cena kese koju ti odrediš",
+        "figureLabel": "Umesto nule, na tvojoj kasi",
+        "figureNote": "mesečno, ako se kese preuzmu",
+        "rowBags": "Kese mesečno",
+        "rowPeople": "Ljudi koji te prvi put probaju",
+        "rowPeopleValue": "do {{count}}",
+        "disclaimer": "Ovo je samo množenje brojeva koje si sam uneo — ne obećanje prodaje. Koliko će se kesa stvarno preuzeti zavisi od kraja, termina i cene."
+      }
+    },
+    "journey": {
+      "eyebrow": "02 — Više od prihoda",
+      "titleLine1": "Ne dobijaš samo novac.",
+      "titleLine2": "Dobijaš nove goste.",
+      "lead": "Novi gost ne mora prvo da vidi reklamu. Može prvo da proba tvoju hranu — i to tako što je kupi. Ako mu se svidi, sledeći put dolazi po punoj ceni.",
+      "steps": {
+        "1": {
+          "label": "Korak 01",
+          "title": "Nađe tvoj lokal",
+          "body": "Traži kesu u svom kraju i vidi ime koje do sada nije primetio."
+        },
+        "2": {
+          "label": "Korak 02",
+          "title": "Kupi prvi zalogaj",
+          "body": "Ne dobija uzorak — plaća. Zato i dolazi zaista zainteresovan."
+        },
+        "3": {
+          "label": "Korak 03",
+          "title": "Ulazi kod tebe",
+          "body": "Vidi lokal, ljude i ponudu koju do tada nije znao."
+        },
+        "4": {
+          "label": "Korak 04",
+          "title": "Proba tvoju hranu",
+          "body": "Ovo je trenutak koji reklama ne može da kupi."
+        },
+        "5": {
+          "label": "Korak 05",
+          "title": "Vraća se po punoj ceni",
+          "body": "Sada je tvoj gost, ne Klopinov."
+        }
+      },
+      "quote": "Kod klasične reklame plaćaš da te neko vidi. Ovde ti plaćaju da te probaju.",
+      "cta": "Postani partner"
+    },
+    "product": {
+      "eyebrow": "03 — Kontrola i proizvod",
+      "title": "Ti odlučuješ šta ide na Klopino.",
+      "lead": "Koliko kesa, po kojoj ceni, u kom terminu — i da li danas objavljuješ uopšte. Klopino ti ne uzima ni kuhinju, ni kasu, ni odluku.",
+      "tabs": {
+        "1": "01 Objaviš",
+        "2": "02 Rezervišu",
+        "3": "03 Preuzimaju"
+      },
+      "panel": {
+        "title": "Panel lokala",
+        "statPublished": "Objavljeno",
+        "statReserved": "Rezervisano",
+        "statCollected": "Preuzeto",
+        "offerLabel": "Aktivna ponuda · ti je postavljaš",
+        "offerBags": "Kese",
+        "offerPrice": "Cena",
+        "offerWindow": "Termin",
+        "statusFree": "Slobodno",
+        "statusReserved": "Rezervisano",
+        "statusWaiting": "Čeka preuzimanje",
+        "statusCollected": "Preuzeto {{time}}",
+        "emptySlot": "1 kesa još slobodna",
+        "emptySlotNote": "čeka kupca"
+      },
+      "steps": {
+        "1": {
+          "label": "Korak 01 · ti",
+          "title": "Objaviš šta ti je ostalo",
+          "body": "Otvoriš panel, uneseš koliko kesa imaš, po kojoj ceni i u kom terminu se preuzimaju. Ako danas nemaš višak — ne objavljuješ.",
+          "chip": "Traje oko 30 sekundi"
+        },
+        "2": {
+          "label": "Korak 02 · kupci",
+          "title": "Rezervacije počnu da ulaze",
+          "body": "Ljudi iz kraja vide tvoju ponudu u aplikaciji i rezervišu. U ovom koraku ti ne radiš ništa — samo gledaš brojač.",
+          "chip": "Ti ne radiš ništa"
+        },
+        "3": {
+          "label": "Korak 03 · na kasi",
+          "title": "Kupac dolazi po kesu",
+          "body": "Pokaže kod, plati tebi i uzme kesu. Ti u panelu tapneš „preuzeto\". Ceo susret traje oko minut.",
+          "chip": "Novac ide direktno tebi"
+        }
+      },
+      "cards": {
+        "equipment": {
+          "title": "Bez opreme",
+          "body": "Radi u browseru na telefonu iza pulta."
+        },
+        "training": {
+          "title": "Bez obuke",
+          "body": "Tri polja i jedno dugme. Postavljanje je jedan poziv."
+        }
+      }
+    },
+    "objection": {
+      "eyebrow": "04 — Realno pitanje",
+      "title": "A šta ako se ne proda?",
+      "lead": "Onda si tačno tamo gde si i danas — samo si probao. Hrana ostaje tvoja, ništa nisi kupio unapred i nikakva naknada se ne obračunava.",
+      "items": {
+        "1": {
+          "bold": "Nema robe na zalihama.",
+          "rest": "Ne kupuješ ništa i ne uplaćuješ ništa unapred."
+        },
+        "2": {
+          "bold": "Kesa koja se ne preuzme ostaje tebi.",
+          "rest": "Naknada se veže samo za preuzete kese."
+        },
+        "3": {
+          "bold": "Kupac koji ne dođe dobija strajk.",
+          "rest": "Ti ne gubiš — a ponavljači ne mogu više da rezervišu."
+        },
+        "4": {
+          "bold": "Novac ne prolazi kroz nas.",
+          "rest": "Kupac plaća tebi, na tvojoj kasi, kad dođe."
+        }
+      }
+    },
+    "benefits": {
+      "title": "Šta dobijaš kao Klopino partner",
+      "items": {
+        "1": {
+          "title": "Vraćaš deo već napravljenog troška",
+          "body": "Hrana koja bi u kanti vredela nula prodaje se po ceni koju ti odrediš."
+        },
+        "2": {
+          "title": "Dolaziš do novih gostiju",
+          "body": "Ljudi koji tvoju hranu prvi put probaju kroz Klopino mogu postati redovni gosti."
+        },
+        "3": {
+          "title": "Gradiš bolji brend",
+          "body": "Pokazuješ gostima i svojim ljudima da ne bacaš ono što je i dalje dobro."
+        }
+      }
+    },
+    "scarcity": {
+      "title": "Lokali se uključuju naselje po naselje.",
+      "body": "Da bi svaki lokal imao dovoljno kupaca za svoje kese, mesta se otvaraju postepeno, po naseljima. Prijavi se i biraš termin koji tebi odgovara.",
+      "cta": "Rezerviši mesto"
+    },
+    "apply": {
+      "title": "Hajde da probamo.",
+      "lead": "Ne moraš da menjaš način rada. Kreni sa nekoliko kesa dnevno i vidi koliko ljudi u tvom kraju želi da ih pokupi.",
+      "steps": {
+        "1": {
+          "title": "Javiš nam se",
+          "body": "Ostaviš podatke ispod — odgovaramo u roku od jednog radnog dana."
+        },
+        "2": {
+          "title": "Dogovorimo detalje",
+          "body": "Jedan poziv: kakav ti je višak, koji termin ti odgovara i pod kojim uslovima radimo."
+        },
+        "3": {
+          "title": "Postaviš prvu kesu",
+          "body": "Otvoriš panel u browseru, uneseš tri polja i objaviš."
+        },
+        "4": {
+          "title": "Krene prodaja",
+          "body": "Prvi gost dolazi po kesu i plaća na tvojoj kasi."
+        }
+      },
+      "form": {
+        "title": "Prijavi svoj lokal",
+        "requiredBefore": "Sva polja sa",
+        "requiredAfter": "su obavezna.",
+        "fields": {
+          "venueName": {
+            "label": "Ime lokala"
+          },
+          "contactName": {
+            "label": "Kontakt osoba"
+          },
+          "email": {
+            "label": "Mejl"
+          },
+          "phone": {
+            "label": "Telefon"
+          },
+          "venueType": {
+            "label": "Tip lokala",
+            "options": {
+              "BAKERY": "Pekara",
+              "RESTAURANT": "Restoran",
+              "CAFE": "Kafić",
+              "PASTRY": "Poslastičarnica",
+              "HOTEL": "Hotel",
+              "CATERING": "Ketering",
+              "CHAIN": "Lanac / više lokala",
+              "OTHER": "Drugo"
+            }
+          },
+          "venueCount": {
+            "label": "Broj lokala"
+          },
+          "address": {
+            "label": "Adresa i grad"
+          },
+          "message": {
+            "label": "Šta ti obično ostane na kraju dana?",
+            "placeholder": "Peciva, sendviči, dnevni meni…"
+          }
+        },
+        "errors": {
+          "required": "Popuni sva obavezna polja pre slanja.",
+          "email": "Proveri format mejl adrese.",
+          "network": "Nešto je puklo pri slanju. Pokušaj ponovo — ili nam piši na mejl ispod."
+        },
+        "submit": "Postani partner",
+        "submitting": "Šalje se…",
+        "finePrint": "Podatke koristimo isključivo da te kontaktiramo u vezi sa Klopinom.",
+        "success": {
+          "title": "Prijava je poslata.",
+          "bodyBefore": "Javljamo se na",
+          "bodyAfter": "u roku od jednog radnog dana.",
+          "reset": "Prijavi još jedan lokal"
+        }
+      }
+    },
+    "conclusion": {
+      "statementLine1": "Ako je hrana dobra za gosta,",
+      "statementLine2": "dobra je i za Klopino.",
+      "cta": "Postani Klopino partner"
+    },
+    "footer": {
+      "tagline": "„Dobra hrana ne završava u kanti.\"",
+      "partnersHeading": "Za partnere",
+      "linkBill": "Račun koji postoji",
+      "linkHow": "Kako radi",
+      "linkRisk": "Šta ako se ne proda",
+      "brandHeading": "Klopino",
+      "linkConsumers": "Za korisnike",
+      "linkContact": "Kontakt",
+      "linkTerms": "Uslovi korišćenja",
+      "contactHeading": "Kontakt",
+      "location": "Beograd, Srbija"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+# BuildKit picks up `<Dockerfile>.dockerignore` next to the Dockerfile — scoped
+# to this image, so it does not affect other builds with the repo-root context.
+# Keep the context to what the API image needs (sources + lockfile); everything
+# below is either rebuilt inside the image or irrelevant to the API.
+**/node_modules
+**/dist
+**/build
+**/.turbo
+**/coverage
+**/*.tsbuildinfo
+**/.env
+**/.env.*
+!**/.env.example
+.git
+.github
+.claude
+.expo
+.superpowers
+.playwright-libs
+apps/web
+apps/mobile
+apps/website
+apps/e2e
+deploy
+!deploy/scripts/*.mjs
+docs
+scripts
+**/*.spec.ts
+**/*.md

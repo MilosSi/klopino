@@ -1,0 +1,81 @@
+{
+  "common": {
+    "footerAuto": "Automated message — it is not possible to reply to it.",
+    "panelBadge": "Partner panel"
+  },
+  "verification": {
+    "subject": "Confirm your account",
+    "preheader": "One more click and your Klopino account is active.",
+    "eyebrow": "Account confirmation",
+    "title": "Welcome to Klopino",
+    "intro": "One step to go. Confirm your email address and start reserving bags of food from venues in your neighbourhood.",
+    "button": "Confirm email address",
+    "stepsTitle": "What's next",
+    "step1": "Find venues near you",
+    "step2": "Reserve a bag at a reduced price",
+    "step3": "Pick it up during the pickup window",
+    "closing": "If you didn't create this account, feel free to ignore this message — the account will not be activated."
+  },
+  "passwordReset": {
+    "subject": "Password change request",
+    "eyebrow": "Account security",
+    "title": "Password change",
+    "button": "Set a new password",
+    "linkValid": "The link is valid for 1 hour.",
+    "buyer": {
+      "preheader": "The link to set a new password is valid for 1 hour.",
+      "intro": "A password change was requested for your Klopino account. Set a new password by clicking the button below.",
+      "afterExpiry": "After that, request a new one from the sign-in page.",
+      "closing": "If you didn't request this change, ignore this message — your password stays unchanged."
+    },
+    "staff": {
+      "preheader": "The link for a new partner panel password is valid for 1 hour.",
+      "intro": "A password change was requested for your partner panel access. Set a new password by clicking the button below.",
+      "afterExpiry": "If a Klopino administrator initiated the change, you can request a new link from them.",
+      "closing": "If you didn't request this change, ignore this message and notify your chain administrator."
+    }
+  },
+  "buyerBan": {
+    "subject": "Your Klopino account has been paused",
+    "preheader": "Your account has been paused — details inside.",
+    "eyebrow": "Account status",
+    "title": "Account paused",
+    "introPermanent": "Your Klopino account has been permanently paused. All of your active reservations have been cancelled.",
+    "introTimed": "Your Klopino account has been paused until {{date}}. All of your active reservations have been cancelled.",
+    "reasonLabel": "Reason",
+    "closing": "If you believe this is a mistake, contact us at {{supportEmail}}."
+  },
+  "invoiceIssued": {
+    "subject": "Invoice for {{period}} — Klopino",
+    "preheader": "A new invoice for {{period}} has been issued.",
+    "eyebrow": "Billing",
+    "title": "New invoice",
+    "intro": "An invoice for {{period}} has been issued, totalling {{total}} RSD.",
+    "button": "Open the partner panel",
+    "dueLead": "Payment due: {{date}}.",
+    "dueRest": "The per-venue breakdown is available in the partner panel.",
+    "closing": "Questions about the invoice? Contact us at {{supportEmail}}."
+  },
+  "chainInvite": {
+    "subject": "Welcome to Klopino — set your password",
+    "preheader": "An account for your chain has been created — set your password.",
+    "eyebrow": "Partner panel invitation",
+    "title": "Welcome to Klopino",
+    "intro": "An account for the chain {{chainName}} has been created in the Klopino partner panel. Set your password and take charge of your venues, bags and reports.",
+    "button": "Set password",
+    "inviteValid": "The invitation is valid for 1 hour.",
+    "afterExpiry": "If it expires, a Klopino administrator can send you a new one.",
+    "closing": "Didn't expect this invitation? Contact us at {{supportEmail}}."
+  },
+  "staffInvite": {
+    "subject": "Welcome to Klopino — set your password",
+    "preheader": "An account has been created for you — set your password.",
+    "eyebrow": "Klopino team invitation",
+    "title": "Welcome to Klopino",
+    "intro": "An administrator account has been created for you. Set your password and sign in.",
+    "button": "Set password",
+    "inviteValid": "The invitation is valid for 1 hour.",
+    "afterExpiry": "If it expires, an administrator can send you a new one.",
+    "closing": "Didn't expect this invitation? Contact us at {{supportEmail}}."
+  }
+}

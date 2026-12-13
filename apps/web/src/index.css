@@ -1,0 +1,398 @@
+@import 'tailwindcss';
+
+/* Auth-screen design tokens (.zlg scope) + its keyframes — see auth.css. */
+@import './auth.css';
+
+/* Class-based dark mode: tokens swap under `.dark`, and `dark:` variants work too. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * Klopino design tokens.
+ * Light values are the @theme defaults; `.dark` swaps the same token names.
+ * Tailwind v4 turns each `--color-*` into utilities (bg-*, text-*, border-*).
+ */
+@theme {
+  /* type */
+  --font-display: 'Bitter Variable', Georgia, serif;
+  --font-sans: 'Commissioner Variable', system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-note: 'Caveat Variable', 'Segoe Print', cursive;
+
+  /* radius */
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 16px;
+
+  /* surfaces + text (LIGHT) */
+  --color-bg: #fbf6ee;
+  --color-surface: #ffffff;
+  --color-surface-2: #fcf8f1;
+  --color-border: #efe6d6;
+  --color-border-strong: #e2d6c4;
+  --color-ink: #2a211a;
+  --color-muted: #766858; /* AA on cream (5.0:1) — secondary text */
+
+  /* brand */
+  --color-primary: #c7572f; /* bright brand — large text, prices, accents */
+  --color-primary-strong: #b34d28; /* AA-safe fill for buttons (white text 5.2:1) */
+  --color-primary-hover: #b34d28;
+  --color-primary-text: #a8451f; /* AA-safe terracotta for small text (spec) */
+  --color-on-primary: #ffffff;
+  --color-accent: #e89a2c;
+  --color-accent-soft: #fbefd9;
+  --color-accent-ink: #9a5b12;
+
+  /* semantic status */
+  --color-success: #4e8d5b;
+  --color-success-soft: #e7f1e9;
+  --color-success-ink: #33693f;
+  --color-warning: #d98324;
+  --color-warning-soft: #fbf1e2;
+  --color-warning-ink: #9a5b12;
+  --color-danger: #b83a2b;
+  --color-danger-soft: #f7e4e0;
+  --color-danger-ink: #8f2c20;
+  --color-info: #3e7c8c;
+  --color-info-soft: #e3eef1;
+  --color-info-ink: #2c5c68;
+
+  --color-focus: #c7572f;
+
+  /* Soft terracotta tint — active nav items + initials avatars. */
+  --color-tint: #f7e7de;
+  --color-tint-ink: #a8451f;
+
+  /* Napomene stickers — paper derived from the accent palette */
+  --color-note-paper: #fdf1c9;
+  --color-note-paper-2: #f6e7ae;
+  --color-note-ink: #4a3a14;
+  --color-note-meta: #6f5b2a;
+
+  /* elevation (warm, soft) */
+  --shadow-sm: 0 2px 6px rgba(42, 33, 26, 0.06);
+  --shadow-md: 0 8px 24px rgba(42, 33, 26, 0.08);
+  --shadow-lg: 0 20px 50px -12px rgba(42, 33, 26, 0.22);
+
+  /* motion */
+  --animate-float: float 7s ease-in-out infinite;
+  --animate-float-slow: float 11s ease-in-out infinite;
+  --animate-fade-up: fade-up 0.55s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --animate-slow-zoom: slow-zoom 14s ease-out both;
+  /* Bottom-sheet drawer (mobile nav): the standard sheet ease — fast start,
+     soft landing. Exit is quicker than entry, as dismissals should be. */
+  --animate-sheet-in: sheet-in 0.28s cubic-bezier(0.32, 0.72, 0, 1) both;
+  --animate-sheet-out: sheet-out 0.2s cubic-bezier(0.32, 0.72, 0, 1) both;
+  --animate-scrim-in: scrim-in 0.28s ease-out both;
+  --animate-scrim-out: scrim-out 0.2s ease-out both;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes slow-zoom {
+  from {
+    transform: scale(1.06);
+  }
+  to {
+    transform: scale(1.14);
+  }
+}
+@keyframes sheet-in {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+@keyframes sheet-out {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(100%);
+  }
+}
+@keyframes scrim-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes scrim-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+/* DARK — warm espresso, not pure black; brand brightened a touch for contrast. */
+.dark {
+  --color-bg: #1b1613;
+  --color-surface: #241d18;
+  --color-surface-2: #2b231d;
+  --color-border: #392e26;
+  --color-border-strong: #4a3c30;
+  --color-ink: #f4ece1;
+  --color-muted: #a89a8b;
+
+  --color-primary: #da6a43;
+  --color-primary-strong: #da6a43; /* dark text on terracotta passes AA */
+  --color-primary-hover: #e0744a;
+  --color-primary-text: #e0744a;
+  --color-on-primary: #1b1613;
+  --color-accent: #eba94a;
+  --color-accent-soft: #3a2a18;
+  --color-accent-ink: #eba94a;
+
+  --color-success: #5fa46e;
+  --color-success-soft: #1e3325;
+  --color-success-ink: #abd7b6;
+  --color-warning: #e0922f;
+  --color-warning-soft: #3a2a12;
+  --color-warning-ink: #f0c588;
+  --color-danger: #d9614e;
+  --color-danger-soft: #3a1e18;
+  --color-danger-ink: #f0b5aa;
+  --color-info: #5296a6;
+  --color-info-soft: #16292e;
+  --color-info-ink: #a9d2dc;
+
+  --color-focus: #da6a43;
+
+  --color-tint: #34211a;
+  --color-tint-ink: #e8926e;
+
+  --color-note-paper: #3d3312;
+  --color-note-paper-2: #332a0e;
+  --color-note-ink: #f0e3b2;
+  --color-note-meta: #bfa860;
+
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.45);
+}
+
+/*
+ * Admin area scope. The admin area uses JetBrains Mono for the mono
+ * labels/codes (venue keeps the system mono stack) and a slightly different
+ * DARK palette than the venue panel: filled buttons stay terracotta with WHITE
+ * text (like the mobile app) and the honey/success/warning/danger inks are the
+ * admin design's own values. Scoping the deltas here keeps the venue panel's
+ * visuals byte-identical — only elements under `.admin-scope` change.
+ */
+.admin-scope {
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+.dark .admin-scope {
+  --color-primary-strong: #c7572f; /* filled buttons stay terracotta with WHITE text (like mobile) */
+  --color-on-primary: #ffffff;
+  --color-accent: #e89a2c;
+  --color-accent-soft: #33291b;
+  --color-accent-ink: #f0c588;
+  --color-success: #5fa06e;
+  --color-success-soft: #1f2c23;
+  --color-success-ink: #8fc79c;
+  --color-warning: #e0913a;
+  --color-warning-soft: #332618;
+  --color-warning-ink: #f0c588;
+  --color-danger-ink: #f0a99b;
+}
+
+@layer base {
+  html {
+    color-scheme: light dark;
+  }
+  body {
+    margin: 0;
+    background: var(--color-bg);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    color: var(--color-ink);
+  }
+  *:focus-visible {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      transition-duration: 0.001ms !important;
+      animation-duration: 0.001ms !important;
+    }
+  }
+}
+
+/* One orchestrated entrance for dashboard blocks (reduced-motion handled by
+   the global rule above, which zeroes all animation durations). */
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.animate-rise {
+  animation: rise 0.35s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+/* react-day-picker themed to Klopino tokens (the period-range calendar). */
+.klopino-calendar .rdp-root {
+  --rdp-accent-color: var(--color-primary-strong);
+  --rdp-accent-background-color: var(--color-accent-soft-bg);
+  --rdp-range_start-color: var(--color-on-primary);
+  --rdp-range_end-color: var(--color-on-primary);
+  --rdp-range_start-date-background-color: var(--color-primary-strong);
+  --rdp-range_end-date-background-color: var(--color-primary-strong);
+  --rdp-range_middle-background-color: var(--color-accent-soft-bg);
+  --rdp-range_middle-color: var(--color-ink);
+  --rdp-today-color: var(--color-primary-text);
+  --rdp-selected-border: 2px solid var(--color-primary-strong);
+  --rdp-day-height: 2.25rem;
+  --rdp-day-width: 2.25rem;
+  --rdp-font-family: var(--font-sans);
+  color: var(--color-ink);
+  font-size: 0.8125rem;
+}
+.klopino-calendar .rdp-caption_label {
+  font-family: var(--font-display);
+  font-weight: 700;
+}
+.klopino-calendar .rdp-weekday {
+  color: var(--color-muted);
+  font-size: 0.6875rem;
+}
+
+/* V3 dashboard depth: warm-tinted shadows + hover lift.
+   Structure from the handoff; colors stay token-derived. */
+.zc {
+  box-shadow:
+    0 1px 2px rgba(93, 58, 26, 0.05),
+    0 14px 30px -18px rgba(120, 75, 35, 0.18);
+  transition:
+    box-shadow 0.16s ease,
+    transform 0.16s ease;
+}
+.zc:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 4px 8px rgba(93, 58, 26, 0.06),
+    0 26px 46px -20px rgba(120, 75, 35, 0.3);
+}
+.zc-lg {
+  box-shadow:
+    0 1px 2px rgba(93, 58, 26, 0.05),
+    0 16px 34px -20px rgba(120, 75, 35, 0.2);
+}
+.zc-hero {
+  box-shadow:
+    0 2px 4px rgba(93, 58, 26, 0.05),
+    0 26px 50px -24px rgba(200, 90, 40, 0.3);
+}
+@keyframes zpulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+.animate-zpulse {
+  animation: zpulse 2s ease-in-out infinite;
+}
+
+/* Napomene sticker: paper gradient, pushpin, lifted corner. */
+.note-sticker {
+  position: relative;
+  background: linear-gradient(178deg, var(--color-note-paper) 0%, var(--color-note-paper-2) 100%);
+  border-radius: 3px 3px 14px 3px;
+  box-shadow: 0 10px 18px -8px rgba(42, 33, 26, 0.28);
+  transform: rotate(-1.1deg);
+}
+.note-sticker:nth-child(even) {
+  transform: rotate(0.9deg);
+}
+.dark .note-sticker {
+  box-shadow: 0 10px 18px -8px rgba(0, 0, 0, 0.55);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .note-sticker {
+    transition: transform 0.18s ease;
+  }
+  .note-sticker:hover {
+    transform: rotate(0deg) translateY(-2px);
+  }
+}
+/* Paints --color-bg over the corner — correct only on the page background, not on cards. */
+.note-sticker::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 26px;
+  height: 26px;
+  background: linear-gradient(
+    315deg,
+    var(--color-bg) 47%,
+    rgba(42, 33, 26, 0.14) 50%,
+    transparent 56%
+  );
+  border-radius: 0 0 14px 0;
+}
+.note-sticker-pin {
+  position: absolute;
+  top: -11px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 34% 30%, #e8836b, var(--color-danger) 58%, #7e2418);
+  box-shadow:
+    0 4px 6px rgba(42, 33, 26, 0.35),
+    inset 0 -2px 3px rgba(0, 0, 0, 0.25);
+}
+.note-sticker-pin::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 100%;
+  transform: translateX(-50%);
+  width: 2px;
+  height: 7px;
+  background: linear-gradient(#9a9a9a, #5d5d5d);
+}

@@ -1,0 +1,543 @@
+{
+  "homepage": {
+    "meta": {
+      "title": "Klopino — Good Food Doesn't End Up in the Bin",
+      "description": "Reserve surprise bags from local bakeries, restaurants and cafés at least half off — pay and collect on the spot, at the venue."
+    },
+    "nav": {
+      "howItWorks": "How it works",
+      "app": "App",
+      "forVenues": "For restaurants",
+      "cta": "Become a partner",
+      "menuLabel": "Menu"
+    },
+    "hero": {
+      "eyebrow": "Save a meal · pay at the venue",
+      "titleLine1": "Good food",
+      "titleLine2": "doesn't end up",
+      "titleLine3": "in the bin.",
+      "paragraph": "Before closing, bakeries, restaurants and cafés pack what hasn't sold into a surprise bag. You reserve it, pay on the spot and pick it up.",
+      "ctaPrimary": "Become a partner",
+      "ctaSecondary": "See how it works",
+      "phone": {
+        "alt": "App screen: offers nearby",
+        "stickerReserved": "Reserved"
+      }
+    },
+    "ticker": {
+      "items": {
+        "1": "You pay at the venue, not in the app",
+        "2": "Every bag at least half off",
+        "3": "No subscription",
+        "4": "Reserve in two taps",
+        "5": "No delivery — you pick up at the venue"
+      }
+    },
+    "problem": {
+      "titleLine1": "At 9 pm the food is still good.",
+      "titleLine2": "There's just no one left to sell it to.",
+      "quote": "The problem isn't the quality. The problem is the clock.",
+      "receipt": {
+        "header": "End of shift",
+        "items": {
+          "1": "Cheese bun",
+          "2": "Burek",
+          "3": "Kifla roll",
+          "4": "Jam doughnut"
+        },
+        "total": "{{count}} pieces in total",
+        "toBin": "→ into bags"
+      }
+    },
+    "story": {
+      "eyebrow": "How it works",
+      "title": "The journey of one bag",
+      "note": "Click a station or let it play on its own.",
+      "stepCounter": "{{index}} / {{count}}",
+      "steps": {
+        "1": {
+          "title": "Pastries in the display",
+          "text": "An hour and a half to closing. {{count}} pieces still in the display — all baked that morning.",
+          "chipLabel": "In the display",
+          "chipValue": "{{count}} pieces"
+        },
+        "2": {
+          "title": "The bag goes live on Klopino",
+          "text": "Three fields in the venue panel: how many bags, at what price, in which pickup window.",
+          "chipLabel": "Published",
+          "chipValue": "3 bags · {{price}}"
+        },
+        "3": {
+          "title": "Someone spots it",
+          "text": "Miloš opens the app on his way home from work. The bag is {{distance}} m away.",
+          "chipLabel": "Distance",
+          "chipValue": "{{distance}} m"
+        },
+        "4": {
+          "title": "Reserved",
+          "text": "Two taps. The money never goes through us — he pays at the bakery when he comes for the bag.",
+          "chipLabel": "Code"
+        },
+        "5": {
+          "title": "Picked up at the till",
+          "text": "He shows the code, takes the bag, pays. Ana marks the reservation as picked up in the panel.",
+          "chipLabel": "Duration",
+          "chipValue": "~1 minute"
+        },
+        "6": {
+          "title": "The display case is empty",
+          "text": "The bakery earned money, Miloš had dinner, and the display case is empty.",
+          "chipLabel": "On the counter",
+          "chipValue": "0 pieces"
+        }
+      }
+    },
+    "appSection": {
+      "eyebrow": "App",
+      "title": "Two taps and the bag is yours.",
+      "benefits": {
+        "1": {
+          "title": "Prices without the math",
+          "text": "Whole numbers, no decimals. The bag is always at least half off."
+        },
+        "2": {
+          "title": "Everything in your neighbourhood",
+          "text": "Sorted by distance and by how much time is left before closing."
+        },
+        "3": {
+          "title": "A surprise bag",
+          "text": "You know the venue and the value — not always what exactly is inside. That's half the fun."
+        },
+        "4": {
+          "title": "Pay only on the spot",
+          "text": "The app only reserves. If you can't make it, cancel in one tap."
+        }
+      },
+      "phone": {
+        "alt": "App screen: active reservation with a pickup code",
+        "stickerNoCard": "no card needed",
+        "stickerLastBag": "1 bag left"
+      }
+    },
+    "collage": {
+      "titleLine1": "From today's counter.",
+      "titleLine2": "This is dinner.",
+      "paragraph": "Same day, same kitchen, same recipe as what was sold at noon. The only difference is the clock on the wall.",
+      "sticker": "before closing",
+      "alts": {
+        "1": "Brunch plate",
+        "2": "Cakes",
+        "3": "Main course",
+        "4": "Coffee"
+      }
+    },
+    "venues": {
+      "eyebrow": "For restaurants",
+      "title": "The end of the day is no longer a write-off.",
+      "paragraph": "Publishing takes half a minute, payment goes through your till, and the person coming for the bag is often someone who has never walked in before.",
+      "morph": {
+        "header": "Same plate, three steps",
+        "states": {
+          "1": {
+            "label": "Left in the display",
+            "note": "6 cheese buns, 4 bureks, 9 kifla rolls, 5 doughnuts"
+          },
+          "2": {
+            "label": "A bag on Klopino",
+            "note": "Published at {{time}} · {{price}} · pickup {{pickupTime}}"
+          },
+          "3": {
+            "label": "A guest in the venue",
+            "note": "{{name}} · code {{code}} · paid at the till"
+          }
+        }
+      },
+      "cta": "Become a partner",
+      "panel": {
+        "title": "Venue panel",
+        "stats": {
+          "published": {
+            "label": "Published",
+            "unit": "bags"
+          },
+          "reserved": {
+            "label": "Reserved"
+          },
+          "revenue": {
+            "label": "Today at the till"
+          }
+        },
+        "reservationsLabel": "Reservations · {{window}}",
+        "statusCollected": "Picked up {{time}}",
+        "statusWaiting": "Awaiting pickup",
+        "emptySlot": "1 bag still available",
+        "editOffer": "Edit offer"
+      }
+    },
+    "cta": {
+      "lead": "The food is already made, already paid for, and still good.",
+      "title": "All it's missing is someone to eat it.",
+      "primary": "Download the apps",
+      "secondary": "Become a partner",
+      "finePrint": "An app for iOS and Android · free for buyers"
+    },
+    "footer": {
+      "tagline": "“Good food doesn't end up in the bin.”",
+      "productHeading": "Product",
+      "companyHeading": "Company",
+      "appHeading": "App",
+      "linkHowItWorks": "How it works",
+      "linkApp": "App",
+      "linkForVenues": "For restaurants",
+      "linkContact": "Contact",
+      "linkTerms": "Terms of use",
+      "appStoreUnpublished": "App Store · not published",
+      "googlePlayUnpublished": "Google Play · not published",
+      "location": "Belgrade, Serbia"
+    }
+  },
+  "partnersPage": {
+    "meta": {
+      "title": "Klopino for partners — The end of the day is no longer a write-off",
+      "description": "Sell your end-of-day surplus as surprise bags: you set the price, the quantity and the pickup window, the guest pays at your till — fees apply only to picked-up bags."
+    },
+    "nav": {
+      "badge": "for partners",
+      "linkBill": "The bill",
+      "linkGuests": "New guests",
+      "linkHow": "How it works",
+      "linkRisk": "Risk",
+      "cta": "Become a partner",
+      "menuLabel": "Menu"
+    },
+    "hero": {
+      "eyebrow": "Bakeries · restaurants · cafés · chains",
+      "titleLine1": "The end of the day is",
+      "titleLine2": "no longer a write-off.",
+      "leadBefore": "The food you have left at the end of the day",
+      "leadBold": "is already paid for",
+      "leadAfter": "— ingredients, labour, power, prep. Publish it on Klopino, take the payment at your own till and let new guests taste your food for the first time.",
+      "ctaPrimary": "Become a partner",
+      "ctaSecondary": "How Klopino works",
+      "trust1Bold": "You set",
+      "trust1Rest": "the price, the quantity and the window.",
+      "trust2Bold": "You take the payment",
+      "trust2Rest": "— the money goes to your till.",
+      "photo": {
+        "alt": "Food near the end of a shift",
+        "caption": "end of shift",
+        "title": "{{count}} pastries left over"
+      },
+      "chain": {
+        "title": "What happens next",
+        "cells": {
+          "1": {
+            "label": "1 · Left over",
+            "value": "{{count}} pcs"
+          },
+          "2": {
+            "label": "2 · Klopino",
+            "value": "{{count}} bags"
+          },
+          "3": {
+            "label": "3 · Guest",
+            "value": "at the venue"
+          },
+          "4": {
+            "label": "4 · At the till",
+            "value": "paid"
+          }
+        },
+        "captions": {
+          "1": "Before closing you're left with goods you've already paid for.",
+          "2": "In the panel you pack it into bags — you choose the number, the price and the window.",
+          "3": "Someone from the neighbourhood reserves a bag and comes to you to pick it up.",
+          "4": "They pay at your till. Instead of zero, there's money in the till — and a new guest."
+        }
+      }
+    },
+    "hook": {
+      "eyebrow": "01 — A bill that already exists",
+      "titleLine1": "What you throw away,",
+      "titleLine2": "you've already paid for.",
+      "lead": "Unsold food isn't neutral. It holds ingredients, paid labour, power, prep and rent — all of it has already left the till. When it ends up in the bin, none of that cost comes back.",
+      "cost": {
+        "label": "The cost is already incurred",
+        "items": {
+          "1": "Ingredients",
+          "2": "Your people's working hours",
+          "3": "Power, gas, the oven",
+          "4": "Rent and equipment"
+        },
+        "total": "All paid before the food ever left the kitchen."
+      },
+      "outcomes": {
+        "label": "Three outcomes for the same plate",
+        "rows": {
+          "1": {
+            "title": "Sold during the day",
+            "note": "Regular price, regular guest.",
+            "value": "full price"
+          },
+          "2": {
+            "title": "Binned at 10 pm",
+            "note": "The cost remains, there's no revenue."
+          },
+          "3": {
+            "title": "Sold through Klopino",
+            "note": "Part of the cost comes back — and you gain a guest.",
+            "value": "your price"
+          }
+        }
+      },
+      "calculator": {
+        "title": "Run your own numbers",
+        "question": "How many bags are left over on an average day?",
+        "bagsLabel": "Bags per day",
+        "bagsValueText_one": "{{count}} bag",
+        "bagsValueText_few": "{{count}} bags",
+        "bagsValueText_many": "{{count}} bags",
+        "bagsValueText_other": "{{count}} bags",
+        "priceLabel": "The bag price you set",
+        "figureLabel": "Instead of zero, at your till",
+        "figureNote": "per month, if the bags are picked up",
+        "rowBags": "Bags per month",
+        "rowPeople": "People trying you for the first time",
+        "rowPeopleValue": "up to {{count}}",
+        "disclaimer": "This is just multiplying the numbers you entered yourself — not a sales promise. How many bags actually get picked up depends on the neighbourhood, the window and the price."
+      }
+    },
+    "journey": {
+      "eyebrow": "02 — More than revenue",
+      "titleLine1": "You don't just get money.",
+      "titleLine2": "You get new guests.",
+      "lead": "A new guest doesn't have to see an ad first. They can taste your food first — by buying it. If they like it, next time they come back at full price.",
+      "steps": {
+        "1": {
+          "label": "Step 01",
+          "title": "They find your venue",
+          "body": "Looking for a bag in their neighbourhood, they see a name they'd never noticed before."
+        },
+        "2": {
+          "label": "Step 02",
+          "title": "They buy a first bite",
+          "body": "They don't get a free sample — they pay. That's why they arrive genuinely interested."
+        },
+        "3": {
+          "label": "Step 03",
+          "title": "They walk into your venue",
+          "body": "They see the place, the people and an offer they didn't know until then."
+        },
+        "4": {
+          "label": "Step 04",
+          "title": "They taste your food",
+          "body": "This is the moment no ad can buy."
+        },
+        "5": {
+          "label": "Step 05",
+          "title": "They come back at full price",
+          "body": "Now they're your guest, not Klopino's."
+        }
+      },
+      "quote": "With a classic ad you pay for people to see you. Here, people pay to try you.",
+      "cta": "Become a partner"
+    },
+    "product": {
+      "eyebrow": "03 — Control and product",
+      "title": "You decide what goes on Klopino.",
+      "lead": "How many bags, at what price, in which window — and whether you publish at all today. Klopino takes neither your kitchen, nor your till, nor the decision.",
+      "tabs": {
+        "1": "01 You publish",
+        "2": "02 They reserve",
+        "3": "03 They pick up"
+      },
+      "panel": {
+        "title": "Venue panel",
+        "statPublished": "Published",
+        "statReserved": "Reserved",
+        "statCollected": "Picked up",
+        "offerLabel": "Active offer · you set it up",
+        "offerBags": "Bags",
+        "offerPrice": "Price",
+        "offerWindow": "Pickup",
+        "statusFree": "Available",
+        "statusReserved": "Reserved",
+        "statusWaiting": "Awaiting pickup",
+        "statusCollected": "Picked up {{time}}",
+        "emptySlot": "1 bag still available",
+        "emptySlotNote": "awaiting a buyer"
+      },
+      "steps": {
+        "1": {
+          "label": "Step 01 · you",
+          "title": "You publish what you have left",
+          "body": "You open the panel and enter how many bags you have, at what price and in which window they're picked up. No surplus today? You don't publish.",
+          "chip": "Takes about 30 seconds"
+        },
+        "2": {
+          "label": "Step 02 · buyers",
+          "title": "Reservations start coming in",
+          "body": "People from the neighbourhood see your offer in the app and reserve. At this step you do nothing — you just watch the counter.",
+          "chip": "You do nothing"
+        },
+        "3": {
+          "label": "Step 03 · at the till",
+          "title": "The buyer comes for the bag",
+          "body": "They show the code, pay you and take the bag. You tap “picked up” in the panel. The whole encounter takes about a minute.",
+          "chip": "The money goes straight to you"
+        }
+      },
+      "cards": {
+        "equipment": {
+          "title": "No equipment",
+          "body": "Runs in a browser on the phone behind the counter."
+        },
+        "training": {
+          "title": "No training",
+          "body": "Three fields and one button. Setup is a single phone call."
+        }
+      }
+    },
+    "objection": {
+      "eyebrow": "04 — A fair question",
+      "title": "And what if it doesn't sell?",
+      "lead": "Then you're exactly where you are today — you've simply tried. The food stays yours, you bought nothing upfront and no fee is charged.",
+      "items": {
+        "1": {
+          "bold": "No stock to hold.",
+          "rest": "You buy nothing and prepay nothing."
+        },
+        "2": {
+          "bold": "A bag that isn't picked up stays with you.",
+          "rest": "Fees attach only to picked-up bags."
+        },
+        "3": {
+          "bold": "A buyer who doesn't show up gets a strike.",
+          "rest": "You lose nothing — and repeat offenders can no longer reserve."
+        },
+        "4": {
+          "bold": "The money never passes through us.",
+          "rest": "The buyer pays you, at your till, when they arrive."
+        }
+      }
+    },
+    "benefits": {
+      "title": "What you get as a Klopino partner",
+      "items": {
+        "1": {
+          "title": "You recover part of a cost already incurred",
+          "body": "Food that would be worth zero in the bin sells at a price you set."
+        },
+        "2": {
+          "title": "You reach new guests",
+          "body": "People who first try your food through Klopino can become regulars."
+        },
+        "3": {
+          "title": "You build a better brand",
+          "body": "You show your guests and your own people that you don't throw away what's still good."
+        }
+      }
+    },
+    "scarcity": {
+      "title": "Venues join one neighbourhood at a time.",
+      "body": "So that every venue has enough buyers for its bags, places open gradually, neighbourhood by neighbourhood. Apply and pick the start that suits you.",
+      "cta": "Reserve your spot"
+    },
+    "apply": {
+      "title": "Let's give it a try.",
+      "lead": "You don't have to change how you work. Start with a few bags a day and see how many people in your neighbourhood want to pick them up.",
+      "steps": {
+        "1": {
+          "title": "You get in touch",
+          "body": "Leave your details below — we reply within one business day."
+        },
+        "2": {
+          "title": "We agree the details",
+          "body": "One phone call: what your surplus looks like, which window suits you and on what terms we work."
+        },
+        "3": {
+          "title": "You set up your first bag",
+          "body": "Open the panel in a browser, fill in three fields and publish."
+        },
+        "4": {
+          "title": "Sales begin",
+          "body": "The first guest comes for a bag and pays at your till."
+        }
+      },
+      "form": {
+        "title": "Sign up your venue",
+        "requiredBefore": "All fields marked",
+        "requiredAfter": "are required.",
+        "fields": {
+          "venueName": {
+            "label": "Venue name"
+          },
+          "contactName": {
+            "label": "Contact person"
+          },
+          "email": {
+            "label": "Email"
+          },
+          "phone": {
+            "label": "Phone"
+          },
+          "venueType": {
+            "label": "Venue type",
+            "options": {
+              "BAKERY": "Bakery",
+              "RESTAURANT": "Restaurant",
+              "CAFE": "Café",
+              "PASTRY": "Pastry shop",
+              "HOTEL": "Hotel",
+              "CATERING": "Catering",
+              "CHAIN": "Chain / multiple venues",
+              "OTHER": "Other"
+            }
+          },
+          "venueCount": {
+            "label": "Number of venues"
+          },
+          "address": {
+            "label": "Address and city"
+          },
+          "message": {
+            "label": "What do you usually have left at the end of the day?",
+            "placeholder": "Pastries, sandwiches, the daily menu…"
+          }
+        },
+        "errors": {
+          "required": "Fill in all the required fields before sending.",
+          "email": "Check the email address format.",
+          "network": "Something broke while sending. Try again — or write to us at the email below."
+        },
+        "submit": "Become a partner",
+        "submitting": "Sending…",
+        "finePrint": "We use your details solely to contact you about Klopino.",
+        "success": {
+          "title": "Your application has been sent.",
+          "bodyBefore": "We'll get back to you at",
+          "bodyAfter": "within one business day.",
+          "reset": "Sign up another venue"
+        }
+      }
+    },
+    "conclusion": {
+      "statementLine1": "If the food is good enough for your guests,",
+      "statementLine2": "it's good enough for Klopino.",
+      "cta": "Become a Klopino partner"
+    },
+    "footer": {
+      "tagline": "“Good food doesn't end up in the bin.”",
+      "partnersHeading": "For partners",
+      "linkBill": "A bill that already exists",
+      "linkHow": "How it works",
+      "linkRisk": "What if it doesn't sell",
+      "brandHeading": "Klopino",
+      "linkConsumers": "For consumers",
+      "linkContact": "Contact",
+      "linkTerms": "Terms of use",
+      "contactHeading": "Contact",
+      "location": "Belgrade, Serbia"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "@so/e2e",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Playwright E2E — the GTM scenario matrix (S1/S4/S7b/S7c/S9) against real services",
+  "scripts": {
+    "e2e": "playwright test",
+    "e2e:headed": "playwright test --headed",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@so/db": "workspace:*",
+    "@types/node": "^25.9.3",
+    "argon2": "^0.44.0",
+    "drizzle-orm": "^0.45.2",
+    "typescript": "^6.0.3",
+    "uuidv7": "^1.2.1"
+  }
+}

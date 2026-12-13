@@ -1,0 +1,1 @@
+ALTER TABLE "push_tokens" ADD COLUMN "locale" text DEFAULT 'sr' NOT NULL;

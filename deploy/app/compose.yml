@@ -1,0 +1,70 @@
+# deploy/app/compose.yml — ONE app stack template, instantiated per environment:
+#   ENV=staging API_IMAGE=ghcr.io/<OWNER>/<REPO>/api:<sha> POSTGRES_PASSWORD=… \
+#     docker compose -f compose.yml up -d
+# `.env` (next to this file, written by the deploy workflow) = deploy/env/${ENV}.env
+# (committed, non-secret) + GitHub Environment secrets. Caddy (deploy/edge)
+# reaches the API over the shared external network `klopino-edge` by the pinned
+# container name `klopino-${ENV}-api`.
+name: klopino-${ENV}
+
+services:
+  postgres:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: klopino
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD is required}
+      POSTGRES_DB: klopino
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U klopino -d klopino']
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    networks: [internal]
+
+  # One-shot: applies packages/db/migrations, then exits. `api` only starts
+  # after it exited 0, so a failed migration blocks the release (old api keeps
+  # running until `up -d` replaces it).
+  migrate:
+    image: ${API_IMAGE:?API_IMAGE is required}
+    # drizzle.config.ts resolves schema/migrations relative to cwd → cd first.
+    command: ['sh', '-c', 'cd node_modules/@so/db && /app/node_modules/.bin/drizzle-kit migrate']
+    env_file: [.env]
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks: [internal]
+    restart: 'no'
+
+  api:
+    image: ${API_IMAGE:?API_IMAGE is required}
+    container_name: klopino-${ENV}-api
+    restart: unless-stopped
+    env_file: [.env]
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    networks: [internal, edge]
+    healthcheck:
+      test:
+        [
+          'CMD',
+          'node',
+          '-e',
+          "fetch('http://localhost:3000/').then((r)=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))",
+        ]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+volumes:
+  pgdata: {}
+
+networks:
+  internal: {}
+  edge:
+    external: true
+    name: klopino-edge

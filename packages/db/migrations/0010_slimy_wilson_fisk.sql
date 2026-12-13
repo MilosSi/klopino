@@ -1,0 +1,1 @@
+ALTER TABLE "offer_templates" ADD COLUMN "publish_time_local" text DEFAULT '10:00' NOT NULL;

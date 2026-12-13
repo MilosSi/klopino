@@ -1,0 +1,22 @@
+# S6 (buyer side) — past the cutoff the app BLOCKS cancelling (deliberate UX:
+# prevention instead of a strike): the button is inert and the explicit
+# "Otkazivanje više nije moguće." note is shown. The strike path itself is
+# domain/API-tested; this flow proves the honest UI gate.
+appId: app.klopino.mobile
+---
+- launchApp:
+    clearState: true
+    permissions:
+      all: allow
+- runFlow:
+    file: _login.yaml
+    env:
+      EMAIL: 'm-s6@primer.test'
+- extendedWaitUntil:
+    visible: 'Maestro S6 pekara'
+    timeout: 20000
+- tapOn: 'Maestro S6 pekara'
+- tapOn: 'Rezerviši kesu'
+- extendedWaitUntil:
+    visible: 'Otkazivanje više nije moguće.'
+    timeout: 15000

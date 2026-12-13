@@ -1,0 +1,42 @@
+{
+  "WINDOW_REMINDER": {
+    "title": "{{minutes}} min of the window left",
+    "body": "{{venue}} is waiting for you until {{until}}. Your code is {{code}}."
+  },
+  "NO_SHOW_QUESTION": {
+    "title": "Your bag was waiting",
+    "body": "It looks like you didn't collect your bag at {{venue}}. Is everything okay? If you did pay, report a problem."
+  },
+  "VENUE_CANCELLED": {
+    "title": "The shop cancelled",
+    "body": "{{venue}} cancelled your reservation for today. No strike, no charge — check the other offers."
+  },
+  "OFFER_PUBLISHED": {
+    "title": "New bags: {{venue}}",
+    "body": "Just published — bags from {{price}} RSD, window {{window}}. Hurry while they last."
+  },
+  "BAN_LIFTED": {
+    "title": "Welcome back",
+    "body": "The pause is over — reserving is open again. See what's on today."
+  },
+  "DISPUTE_RESOLVED": {
+    "title": "Your report is resolved",
+    "body": "Report {{ref}} has been resolved — open to see the outcome."
+  },
+  "DISPUTE_OVERRIDDEN": {
+    "title": "The decision on your report has changed",
+    "body": "Report {{ref}} was re-examined and the decision has changed — open to see the new outcome."
+  },
+  "RATE_REMINDER": {
+    "title": "How was the bag?",
+    "body": "Rate your bag from {{venue}} — your rating helps others choose. You have 48h."
+  },
+  "PRIORITY_EARNED": {
+    "title": "You earned a priority reservation",
+    "body": "Sorry the venue let you down: pick a venue in the app and we will reserve a bag for you the moment they publish. Valid 30 days."
+  },
+  "PRIORITY_RESERVED": {
+    "title": "Reserved for you — code {{code}}",
+    "body": "{{venue}} just published and your priority reservation is in. Your code is {{code}}."
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "WINDOW_REMINDER": {
+    "title": "Ostalo je još {{minutes}} min prozora",
+    "body": "{{venue}} te čeka do {{until}}. Tvoj kod je {{code}}."
+  },
+  "NO_SHOW_QUESTION": {
+    "title": "Kesa te je čekala",
+    "body": "Izgleda da nisi preuzeo/la kesu u lokalu {{venue}}. Je li sve u redu? Ako si platio/la, prijavi problem."
+  },
+  "VENUE_CANCELLED": {
+    "title": "Lokal je otkazao",
+    "body": "{{venue}} je otkazao tvoju današnju rezervaciju. Bez strajka i bez naplate — pogledaj druge ponude."
+  },
+  "OFFER_PUBLISHED": {
+    "title": "Nove kese: {{venue}}",
+    "body": "Upravo objavljeno — kese od {{price}} RSD, prozor {{window}}. Požuri dok ima."
+  },
+  "BAN_LIFTED": {
+    "title": "Dobrodošao/la nazad",
+    "body": "Pauza je istekla — rezervacije su ponovo otvorene. Pogledaj šta ima danas."
+  },
+  "DISPUTE_RESOLVED": {
+    "title": "Tvoja prijava je rešena",
+    "body": "Prijava {{ref}} je rešena — otvori da vidiš ishod."
+  },
+  "DISPUTE_OVERRIDDEN": {
+    "title": "Odluka o tvojoj prijavi je promenjena",
+    "body": "Prijava {{ref}} je ponovo razmotrena i odluka je promenjena — otvori da vidiš novi ishod."
+  },
+  "RATE_REMINDER": {
+    "title": "Kakva je bila kesa?",
+    "body": "Oceni kesu iz lokala {{venue}} — tvoja ocena pomaže drugima da izaberu. Imaš 48h."
+  },
+  "PRIORITY_EARNED": {
+    "title": "Dobio/la si prioritetnu rezervaciju",
+    "body": "U znak izvinjenja što te je lokal izneverio: izaberi lokal u aplikaciji i rezervisaćemo ti kesu čim objave ponudu. Važi 30 dana."
+  },
+  "PRIORITY_RESERVED": {
+    "title": "Rezervisano ti je — kod {{code}}",
+    "body": "{{venue}} je upravo objavio ponudu i tvoja prioritetna rezervacija je napravljena. Kod je {{code}}."
+  }
+}

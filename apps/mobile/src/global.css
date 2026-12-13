@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Klopino tokens (mirrors apps/web/src/index.css). Light values are the default;
+ * `.dark` swaps the same names. Dark mode is CLASS-based (user toggle, light by
+ * default) — never the device scheme.
+ */
+:root {
+  --color-bg: #fbf6ee;
+  --color-surface: #ffffff;
+  --color-surface-2: #fcf8f1;
+  --color-border: #efe6d6;
+  --color-border-strong: #e2d6c4;
+  --color-ink: #2a211a;
+  --color-muted: #766858;
+
+  --color-primary: #c7572f;
+  --color-primary-strong: #b34d28;
+  --color-primary-text: #a8451f;
+  --color-on-primary: #ffffff;
+  --color-accent: #e89a2c;
+  --color-accent-soft: #fbefd9;
+  --color-accent-ink: #9a5b12;
+
+  --color-success: #4e8d5b;
+  --color-success-soft: #e7f1e9;
+  --color-success-ink: #33693f;
+  --color-warning: #d98324;
+  --color-warning-soft: #fbf1e2;
+  --color-warning-ink: #9a5b12;
+  --color-danger: #b83a2b;
+  --color-danger-soft: #f7e4e0;
+  --color-danger-ink: #8f2c20;
+  --color-info: #3e7c8c;
+  --color-info-soft: #e3eef1;
+  --color-info-ink: #2c5c68;
+}
+
+.dark:root {
+  --color-bg: #1b1613;
+  --color-surface: #241d18;
+  --color-surface-2: #2b231d;
+  --color-border: #392e26;
+  --color-border-strong: #4a3c30;
+  --color-ink: #f4ece1;
+  --color-muted: #a89a8b;
+
+  --color-primary: #da6a43;
+  --color-primary-strong: #da6a43;
+  --color-primary-text: #e0744a;
+  --color-on-primary: #1b1613;
+  --color-accent: #eba94a;
+  --color-accent-soft: #3a2a18;
+  --color-accent-ink: #eba94a;
+
+  --color-success: #5fa46e;
+  --color-success-soft: #1e3325;
+  --color-success-ink: #abd7b6;
+  --color-warning: #e0922f;
+  --color-warning-soft: #3a2a12;
+  --color-warning-ink: #f0c588;
+  --color-danger: #d9614e;
+  --color-danger-soft: #3a1e18;
+  --color-danger-ink: #f0b5aa;
+  --color-info: #5296a6;
+  --color-info-soft: #16292e;
+  --color-info-ink: #a9d2dc;
+}

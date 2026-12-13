@@ -1,0 +1,27 @@
+# S5 — on-time cancel: reserve (window +3h), cancel while the cutoff holds,
+# outcome lands in history as OTKAZANO and the Profil stays strike-free.
+appId: app.klopino.mobile
+---
+- launchApp:
+    clearState: true
+    permissions:
+      all: allow
+- runFlow:
+    file: _login.yaml
+    env:
+      EMAIL: 'm-s5@primer.test'
+- extendedWaitUntil:
+    visible: 'Maestro S5 pekara'
+    timeout: 20000
+- tapOn: 'Maestro S5 pekara'
+- tapOn: 'Rezerviši kesu'
+- extendedWaitUntil:
+    visible: 'Otkaži rezervaciju'
+    timeout: 15000
+- tapOn: 'Otkaži rezervaciju'
+- tapOn: 'Istorija'
+- extendedWaitUntil:
+    visible: 'Otkazano'
+    timeout: 15000
+- tapOn: 'Profil'
+- assertVisible: 'Uredno preuzimaš'

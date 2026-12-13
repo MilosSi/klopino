@@ -1,0 +1,16 @@
+# Shared login subflow — callers pass EMAIL via env. The password is the
+# maestro-seed constant. First "Prijavi se" is the Welcome CTA, second submits.
+appId: app.klopino.mobile
+---
+- tapOn: 'Prijavi se'
+- tapOn:
+    id: 'login-email'
+- inputText: ${EMAIL}
+- tapOn:
+    id: 'login-password'
+- inputText: 'klopino-dev-123'
+- hideKeyboard
+- tapOn: 'Prijavi se'
+- extendedWaitUntil:
+    visible: 'Dobar dan'
+    timeout: 20000

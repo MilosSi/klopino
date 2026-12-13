@@ -1,0 +1,34 @@
+{
+  "name": "klopino",
+  "private": true,
+  "packageManager": "pnpm@11.1.2",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "dev:setup": "turbo run build --filter=@so/db... --output-logs=errors-only && pnpm --filter @so/db exec tsx ../../scripts/dev-setup.ts",
+    "lint": "eslint . && pnpm --filter @so/mobile lint",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "i18n:check": "node scripts/check-i18n-parity.mjs && node scripts/check-diacritics.mjs && node scripts/check-cyrillic.mjs",
+    "typecheck": "turbo run typecheck && tsc -p scripts",
+    "test": "turbo run test",
+    "test:db": "pnpm --filter @so/db db:migrate:test && RUN_DB_TESTS=1 pnpm --filter @so/db test && RUN_DB_TESTS=1 pnpm --filter api test:e2e",
+    "test:e2e": "pnpm --filter @so/db db:migrate:test && pnpm --filter @so/e2e e2e"
+  },
+  "devDependencies": {
+    "@so/config": "workspace:*",
+    "eslint": "^10.4.1",
+    "prettier": "^3.8.4",
+    "turbo": "^2.9.18"
+  },
+  "pnpm": {
+    "overrides": {
+      "react": "19.2.3",
+      "react-dom": "19.2.3"
+    }
+  }
+}

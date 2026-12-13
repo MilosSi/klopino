@@ -1,0 +1,244 @@
+@import 'tailwindcss';
+
+/*
+ * Klopino marketing website design tokens — ported 1:1 from the design.
+ * Names are kebab-case, no prefix. A couple of names differ from the design's
+ * CSS-var names to avoid colliding with the `body` element / `border` CSS
+ * property once Tailwind turns them into utilities: `--body` -> `--color-body-text`,
+ * `--border` -> `--color-border-1`.
+ */
+@theme {
+  /* colors */
+  --color-cream: #fbf6ee;
+  --color-cream-warm: #f3eadb;
+  --color-white: #ffffff;
+  --color-terracotta: #c7572f;
+  --color-terracotta-dark: #b34d28;
+  --color-terracotta-tint: #fdefe6;
+  --color-peach: #f2cdaf;
+  --color-amber: #e89a2c;
+  --color-amber-deep: #d98324;
+  --color-ink: #2a211a;
+  --color-ink-deep: #1b1613;
+  --color-ink-panel: #241d18;
+  --color-body-text: #5f5445;
+  --color-muted: #766858;
+  --color-muted-2: #8a7c68;
+  --color-muted-3: #a3947e;
+  --color-border-1: #e7dbc7;
+  --color-border-2: #efe6d6;
+  --color-border-3: #dccdb4;
+  --color-border-4: #e2d6c4;
+  --color-border-5: #ddd0b9;
+  --color-sand: #fbefd9;
+  --color-sand-border: #f0dfbe;
+  --color-sand-text: #9a5b12;
+  --color-success-bg: #e7f1e9;
+  --color-success-text: #33693f;
+  --color-warn-bg: #fbf1e2;
+  --color-error-bg: #fbeae4;
+  --color-error-br: #f0cdbf;
+  --color-error-text: #9a3b12;
+  --color-footer-text: #c4b6a5;
+  --color-footer-muted: #6f6355;
+  --color-dark-body: #c4b6a5;
+  --color-dark-body-2: #a89a8b;
+  --color-dark-heading: #f4ece1;
+
+  /* type */
+  --font-display: 'Bitter Variable', serif;
+  --font-sans: 'Commissioner Variable', sans-serif;
+  --font-mono: 'JetBrains Mono Variable', monospace;
+
+  /* shadows */
+  --shadow-card-soft: 0 5px 14px rgba(42, 33, 26, 0.05);
+  --shadow-card: 0 24px 54px rgba(42, 33, 26, 0.1);
+  --shadow-phone-light: 0 28px 60px rgba(42, 33, 26, 0.26);
+  --shadow-phone-hero: 0 34px 70px rgba(27, 22, 19, 0.42);
+  --shadow-sticker: 0 12px 26px rgba(27, 22, 19, 0.24);
+  --shadow-sticker-amber: 0 10px 22px rgba(0, 0, 0, 0.4);
+  --shadow-on-dark: 0 20px 44px rgba(0, 0, 0, 0.45);
+  --shadow-receipt: 0 24px 54px rgba(0, 0, 0, 0.45);
+  --shadow-bag-marker: 0 12px 26px rgba(199, 87, 47, 0.42);
+  --shadow-form: 0 30px 66px rgba(27, 22, 19, 0.3);
+}
+
+html {
+  scroll-behavior: smooth;
+  /* Safety net against page-level horizontal overflow on mobile: guards against any absolutely-positioned
+     decorative element (rotated phone mockups, stickers at negative
+     offsets) widening the page on small screens. `clip`, not `hidden` --
+     `hidden` would turn <html> into a new scroll container (and a new
+     containing block for position: fixed descendants), `clip` just clips
+     the paint without those side effects. */
+  overflow-x: clip;
+}
+
+/* Scroll-reveal initial state: applies only when JS is running (html.js) and
+   motion is allowed — prerendered HTML ships fully visible. */
+html.js .reveal-hidden {
+  opacity: 0;
+  transform: translateY(20px);
+}
+@media (prefers-reduced-motion: reduce) {
+  html.js .reveal-hidden {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/*
+ * Floating decoration. Applied to the
+ * hero's background food icons and the 3 stickers; each element sets its own
+ * animation-duration (9-12.5s) and animation-delay (staggered) inline, since
+ * those vary per element.
+ */
+@keyframes fl1 {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-15px) rotate(7deg);
+  }
+}
+@keyframes fl2 {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-22px) rotate(-8deg);
+  }
+}
+@keyframes fl3 {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-4deg);
+  }
+  50% {
+    transform: translateY(-11px) rotate(9deg);
+  }
+}
+
+/*
+ * Collage tile hover: keeps the tile's own baked-in rotation
+ * (set per-tile via the --tile-rotate custom property) and adds
+ * translateY(-10px) scale(1.03) on hover. A CSS custom property is the only
+ * way to compose a per-tile rotation value (from the component's data
+ * array) with a shared hover transform — a Tailwind arbitrary-value class
+ * built from a template-literal interpolation would never be picked up by
+ * Tailwind's static source scanner.
+ */
+.collage-tile {
+  transform: rotate(var(--tile-rotate, 0deg));
+  transition: transform 0.4s cubic-bezier(0.2, 0.7, 0.3, 1);
+  /* Hints the compositor to promote the tile to its own layer up front, so
+     the hover transform animates a cached bitmap instead of re-rasterizing
+     the full-resolution decoded photo on every frame (the hover jank). */
+  will-change: transform;
+}
+.collage-tile:hover {
+  transform: rotate(var(--tile-rotate, 0deg)) translateY(-10px) scale(1.03);
+}
+
+/* Story stage: the stage scrolls horizontally on narrow
+   viewports (min-width: 960px content inside a narrower container) but
+   hides its scrollbar -- it still drags/swipes on touch and scrolls via
+   keyboard/wheel, just without the visible track. */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Ticker marquee: translateX(0) -> translateX(-50%), the second
+   (aria-hidden) run makes the loop seamless. Duration is tweakable per
+   TICKER_SPEED_S and applied inline by the ticker component. */
+@keyframes mq {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/*
+ * Story stage travelling-bag marker. This keyframe must animate ONLY `scale`, never `transform` — the
+ * bag's position offset is a `transform: translate(...)` set by the
+ * component, and animating `transform` here would overwrite (not compose
+ * with) that offset and knock the bag off-center. The standalone CSS
+ * `scale` property animates independently of `transform`.
+ */
+@keyframes bob {
+  0%,
+  100% {
+    scale: 1;
+  }
+  50% {
+    scale: 1.07;
+  }
+}
+
+/*
+ * Calculator range slider (/partneri "The calculator"):
+ * terracotta thumb (26px, 3px cream border) on a `--border-1` track. Scoped
+ * to `.calc-range` (Calculator's own input) rather than a global `input[type
+ * =range]` rule, so it never leaks onto some future unrelated range input.
+ * WebKit and Moz each require their own vendor-prefixed pseudo-elements --
+ * there is no standard shorthand, and neither is reachable via a Tailwind
+ * arbitrary-value class, hence a plain scoped CSS block instead.
+ */
+.calc-range {
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+.calc-range::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 99px;
+  background: var(--color-border-1);
+}
+.calc-range::-webkit-slider-thumb {
+  appearance: none;
+  width: 26px;
+  height: 26px;
+  margin-top: -10px;
+  border-radius: 50%;
+  background: var(--color-terracotta);
+  border: 3px solid var(--color-cream);
+  box-shadow: 0 3px 10px rgba(199, 87, 47, 0.4);
+}
+.calc-range::-moz-range-track {
+  height: 6px;
+  border-radius: 99px;
+  background: var(--color-border-1);
+}
+.calc-range::-moz-range-thumb {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--color-terracotta);
+  border: 3px solid var(--color-cream);
+  box-shadow: 0 3px 10px rgba(199, 87, 47, 0.4);
+}
+
+/* Every animation above is decorative motion — reduced-motion users get the
+   end state with no movement, matching the useReveal hook's own
+   reduced-motion short-circuit for scroll reveals. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+  /* `html { scroll-behavior: smooth }` above also counts as motion — anchor
+     nav links (nav/footer/hero CTAs) should jump instantly, not animate. */
+  html {
+    scroll-behavior: auto;
+  }
+}

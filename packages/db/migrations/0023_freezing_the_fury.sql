@@ -1,0 +1,1 @@
+ALTER TYPE "public"."audit_action" ADD VALUE 'ADMIN_INVITE_RESENT';

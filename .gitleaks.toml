@@ -1,0 +1,23 @@
+title = "Klopino gitleaks config"
+
+[extend]
+useDefault = true
+
+# Only specific, known-fake values are allowed — no whole paths. Each entry
+# below is a test fixture password used against a throwaway test database,
+# or a translation-key attribute.
+[allowlist]
+description = "Known fake fixture values and i18n key attributes"
+# regexTarget "line" runs these against the whole source line (the default
+# compares only the captured secret, which would not contain `i18nKey="`).
+regexTarget = "line"
+regexes = [
+  # react-i18next's `i18nKey="…"` trips the generic-api-key rule; translation
+  # key names are never secrets.
+  '''i18nKey="[A-Za-z0-9._-]+"''',
+  # Fake passwords in API, Playwright and web tests.
+  '''['"]buyer-Str0ng-pw['"]''',
+  '''['"]owner-pass-(123|456)['"]''',
+  '''['"]klopino-e2e-kupac-123['"]''',
+  '''['"]staraLozinka123['"]''',
+]

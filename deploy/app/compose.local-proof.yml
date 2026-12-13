@@ -1,0 +1,10 @@
+# Local-proof override (NOT used on the server): publishes the API port and
+# lets the containers reach the dev docker-compose MinIO/Mailpit on the host.
+#   ENV=local API_IMAGE=klopino-api:local POSTGRES_PASSWORD=localpw \
+#     docker compose -f compose.yml -f compose.local-proof.yml up -d
+services:
+  migrate:
+    extra_hosts: ['host.docker.internal:host-gateway']
+  api:
+    ports: ['3100:3000']
+    extra_hosts: ['host.docker.internal:host-gateway']

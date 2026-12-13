@@ -1,0 +1,25 @@
+# S8 — a banned buyer sees the pause banner on the Profil and a reserve
+# attempt is refused with the stable, translated error.
+appId: app.klopino.mobile
+---
+- launchApp:
+    clearState: true
+    permissions:
+      all: allow
+- runFlow:
+    file: _login.yaml
+    env:
+      EMAIL: 'm-s8@primer.test'
+- tapOn: 'Profil'
+- extendedWaitUntil:
+    visible: 'Nalog na pauzi'
+    timeout: 15000
+- tapOn: 'Otkrivanje'
+- extendedWaitUntil:
+    visible: 'Maestro S8 pekara'
+    timeout: 20000
+- tapOn: 'Maestro S8 pekara'
+- tapOn: 'Rezerviši kesu'
+- extendedWaitUntil:
+    visible: 'Nalog je trenutno na pauzi — rezervacije nisu moguće.'
+    timeout: 15000

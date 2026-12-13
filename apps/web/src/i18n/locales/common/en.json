@@ -1,0 +1,10 @@
+{
+  "language": "Language",
+  "save": "Save",
+  "cancel": "Cancel",
+  "loading": "Loading…",
+  "errorFallback": {
+    "message": "Something went wrong. Refresh the page.",
+    "reload": "Refresh the page"
+  }
+}

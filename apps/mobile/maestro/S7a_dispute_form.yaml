@@ -1,0 +1,24 @@
+# S7a — a marked no-show is disputable from history: the row explains the
+# strike, "Prijavi problem" opens the form, and the RECEIPT photo is marked
+# mandatory. (The actual upload path is covered by API e2e; driving the OS
+# photo picker is a documented follow-up, not a silent skip.)
+appId: app.klopino.mobile
+---
+- launchApp:
+    clearState: true
+    permissions:
+      all: allow
+- runFlow:
+    file: _login.yaml
+    env:
+      EMAIL: 'm-s7@primer.test'
+- tapOn: 'Rezervacija'
+- tapOn: 'Istorija'
+- extendedWaitUntil:
+    visible: 'Prijavi problem'
+    timeout: 15000
+- tapOn: 'Prijavi problem'
+- extendedWaitUntil:
+    visible: 'Fotografija računa'
+    timeout: 15000
+- assertVisible: 'Obavezno'

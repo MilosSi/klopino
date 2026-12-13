@@ -1,0 +1,1 @@
+ALTER TABLE "venues" ADD COLUMN "bag_description" text;

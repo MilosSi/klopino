@@ -1,0 +1,1 @@
+DROP INDEX "daily_offers_venue_day";

@@ -1,0 +1,1 @@
+ALTER TYPE "public"."reservation_status" ADD VALUE 'CANCELLED_BY_VENUE' BEFORE 'COLLECTED';

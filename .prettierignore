@@ -1,0 +1,16 @@
+**/dist/**
+**/build/**
+**/coverage/**
+**/node_modules/**
+.turbo/
+pnpm-lock.yaml
+
+# Docs are prose authored by hand — don't reflow them.
+*.md
+
+# Design handoff bundles are external artifacts (HTML prototypes).
+docs/design_handoff_*/
+
+# Generated Expo artifacts (typed routes etc.).
+**/.expo/
+apps/mobile/expo-env.d.ts

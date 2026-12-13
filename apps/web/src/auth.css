@@ -1,0 +1,179 @@
+/*
+ * Auth-scoped design tokens for the venue login / forgot / reset screens.
+ * Values mirror the "Klopino — Prijava Premium" design EXACTLY.
+ *
+ * The design themes via `[data-theme="dark"]`; our app toggles a global `.dark`
+ * class on <html> (see lib/theme.tsx). So the dark overrides hang off `.dark`,
+ * not a data attribute. The whole auth tree is wrapped in `<div class="zlg">`.
+ */
+.zlg {
+  --bg: #faf5ee;
+  --ink: #22190f;
+  --muted: #8a7c6a;
+  --faint: #a99c89;
+  --line: #e6dac8;
+  --line-2: #efe6d7;
+  --field: #ffffff;
+  --field-bd: #e2d6c4;
+  --field-ph: #bcae99;
+  --primary: #c45a2a;
+  --primary-d: #a8481f;
+  --green: #3e8e5a;
+  --green-bg: rgba(62, 142, 90, 0.1);
+}
+
+.dark .zlg {
+  --bg: #15110d;
+  --ink: #f2eadc;
+  --muted: #a4957f;
+  --faint: #7d6f5c;
+  --line: rgba(255, 255, 255, 0.1);
+  --line-2: rgba(255, 255, 255, 0.07);
+  --field: rgba(255, 255, 255, 0.04);
+  --field-bd: rgba(255, 255, 255, 0.13);
+  --field-ph: #6f6352;
+  --primary: #d6693a;
+  --primary-d: #c45a2a;
+  --green: #5bb37d;
+  --green-bg: rgba(91, 179, 125, 0.12);
+}
+
+.zlg input::placeholder {
+  color: var(--field-ph);
+}
+
+/* Layout + responsive rules (media queries can't live in inline styles).
+ * Class hooks mirror the #zlg-split / #zlg-visual / #zlg-auth ids. */
+.zlg-split {
+  display: flex;
+  min-height: 100vh;
+  background: var(--bg);
+  font-family: 'Commissioner Variable', sans-serif;
+  color: var(--ink);
+  transition:
+    background 0.4s ease,
+    color 0.4s ease;
+}
+.zlg-auth {
+  width: 44%;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 46px 64px 40px;
+}
+@media (max-width: 940px) {
+  .zlg-split {
+    flex-direction: column;
+  }
+  .zlg-visual {
+    width: 100% !important;
+    height: 230px !important;
+    order: -1;
+  }
+  .zlg-auth {
+    width: 100%;
+    padding: 34px 26px 40px;
+  }
+}
+@media (max-width: 520px) {
+  .zlg-h1 {
+    font-size: 34px !important;
+  }
+}
+
+/* Field focus ring. */
+.zlg-input {
+  transition:
+    border-color 0.18s,
+    box-shadow 0.18s;
+}
+.zlg-input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(196, 90, 42, 0.13);
+}
+
+/* Primary submit button — rest + hover lift. */
+.zlg-btn-primary {
+  transition:
+    transform 0.16s ease,
+    background 0.16s,
+    box-shadow 0.2s;
+}
+.zlg-btn-primary:hover:not(:disabled) {
+  transform: translateY(-1px);
+  background: var(--primary-d);
+  box-shadow: 0 6px 16px rgba(196, 90, 42, 0.28);
+}
+.zlg-btn-primary:disabled {
+  cursor: default;
+}
+
+/* Secondary (outline) button — used by the reset/forgot success states. */
+.zlg-btn-secondary {
+  transition:
+    transform 0.16s,
+    background 0.15s;
+}
+.zlg-btn-secondary:hover {
+  transform: translateY(-1px);
+}
+
+/* Text affordances: forgot link, back link, eye toggle. */
+.zlg-link {
+  transition: opacity 0.15s;
+}
+.zlg-link:hover {
+  opacity: 0.65;
+}
+.zlg-backlink,
+.zlg-eye {
+  transition: color 0.15s;
+}
+.zlg-backlink:hover {
+  color: var(--ink);
+}
+.zlg-eye:hover {
+  color: var(--ink);
+}
+.zlg-theme:hover {
+  color: var(--ink);
+  border-color: var(--field-bd);
+}
+
+@keyframes zfade {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes zspin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes zken {
+  from {
+    transform: scale(1.001);
+  }
+  to {
+    transform: scale(1.07);
+  }
+}
+@keyframes zpop {
+  0% {
+    transform: scale(0.5);
+    opacity: 0;
+  }
+  60% {
+    transform: scale(1.08);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}

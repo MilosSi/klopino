@@ -1,0 +1,1 @@
+ALTER TABLE "chains" ADD COLUMN "trial_until" timestamp with time zone;

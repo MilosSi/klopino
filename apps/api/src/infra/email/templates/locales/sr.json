@@ -1,0 +1,81 @@
+{
+  "common": {
+    "footerAuto": "Automatska poruka — na nju nije moguće odgovoriti.",
+    "panelBadge": "Partnerski panel"
+  },
+  "verification": {
+    "subject": "Potvrdite svoj nalog",
+    "preheader": "Još jedan klik i vaš Klopino nalog je aktivan.",
+    "eyebrow": "Potvrda naloga",
+    "title": "Dobro došli u Klopino",
+    "intro": "Ostao je još jedan korak. Potvrdite svoju email adresu i počnite da rezervišete kese sa hranom iz lokala u vašem komšiluku.",
+    "button": "Potvrdite email adresu",
+    "stepsTitle": "Šta zatim",
+    "step1": "Pronađite lokale u blizini",
+    "step2": "Rezervišite kesu po sniženoj ceni",
+    "step3": "Preuzmite je u zadatom terminu",
+    "closing": "Ako niste vi otvorili nalog, slobodno ignorišite ovu poruku — nalog neće biti aktiviran."
+  },
+  "passwordReset": {
+    "subject": "Zahtev za promenu lozinke",
+    "eyebrow": "Bezbednost naloga",
+    "title": "Promena lozinke",
+    "button": "Postavite novu lozinku",
+    "linkValid": "Link važi 1 sat.",
+    "buyer": {
+      "preheader": "Link za postavljanje nove lozinke važi 1 sat.",
+      "intro": "Zatražena je promena lozinke za vaš Klopino nalog. Postavite novu lozinku klikom na dugme ispod.",
+      "afterExpiry": "Nakon toga zatražite novi sa stranice za prijavu.",
+      "closing": "Ako niste vi zatražili promenu, ignorišite ovu poruku — lozinka ostaje nepromenjena."
+    },
+    "staff": {
+      "preheader": "Link za novu lozinku partnerskog panela važi 1 sat.",
+      "intro": "Zatražena je promena lozinke za vaš pristup partnerskom panelu. Postavite novu lozinku klikom na dugme ispod.",
+      "afterExpiry": "Ako je promenu pokrenuo Klopino administrator, novi link možete zatražiti od njega.",
+      "closing": "Ako niste vi zatražili promenu, ignorišite ovu poruku i obavestite administratora vašeg lanca."
+    }
+  },
+  "buyerBan": {
+    "subject": "Vaš Klopino nalog je pauziran",
+    "preheader": "Vaš nalog je pauziran — detalji su u poruci.",
+    "eyebrow": "Status naloga",
+    "title": "Nalog je pauziran",
+    "introPermanent": "Vaš Klopino nalog je trajno pauziran. Sve vaše aktivne rezervacije su otkazane.",
+    "introTimed": "Vaš Klopino nalog je pauziran do {{date}}. Sve vaše aktivne rezervacije su otkazane.",
+    "reasonLabel": "Razlog",
+    "closing": "Ako mislite da je došlo do greške, javite se na {{supportEmail}}."
+  },
+  "invoiceIssued": {
+    "subject": "Faktura za {{period}} — Klopino",
+    "preheader": "Izdata je nova faktura za {{period}}.",
+    "eyebrow": "Fakturisanje",
+    "title": "Nova faktura",
+    "intro": "Izdata je faktura za {{period}} u iznosu od {{total}} RSD.",
+    "button": "Otvorite partnerski panel",
+    "dueLead": "Rok plaćanja: {{date}}.",
+    "dueRest": "Obračun po lokalima je dostupan u partnerskom panelu.",
+    "closing": "Pitanja u vezi sa fakturom? Javite se na {{supportEmail}}."
+  },
+  "chainInvite": {
+    "subject": "Dobro došli u Klopino — postavite lozinku",
+    "preheader": "Nalog za vaš lanac je otvoren — postavite lozinku.",
+    "eyebrow": "Poziv u partnerski panel",
+    "title": "Dobro došli u Klopino",
+    "intro": "Otvoren je nalog za lanac {{chainName}} u Klopino partnerskom panelu. Postavite lozinku i preuzmite upravljanje lokalima, kesama i izveštajima.",
+    "button": "Postavite lozinku",
+    "inviteValid": "Poziv važi 1 sat.",
+    "afterExpiry": "Ako istekne, Klopino administrator vam može poslati novi.",
+    "closing": "Niste očekivali ovaj poziv? Javite se na {{supportEmail}}."
+  },
+  "staffInvite": {
+    "subject": "Dobro došli u Klopino — postavite lozinku",
+    "preheader": "Nalog za vas je otvoren — postavite lozinku.",
+    "eyebrow": "Poziv u Klopino tim",
+    "title": "Dobro došli u Klopino",
+    "intro": "Otvoren je administratorski nalog za vas. Postavite lozinku i prijavite se.",
+    "button": "Postavite lozinku",
+    "inviteValid": "Poziv važi 1 sat.",
+    "afterExpiry": "Ako istekne, administrator vam može poslati novi.",
+    "closing": "Niste očekivali ovaj poziv? Javite se na {{supportEmail}}."
+  }
+}

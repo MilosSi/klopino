@@ -1,0 +1,86 @@
+# deploy/edge/Caddyfile — the single TLS edge for every klopino.example host.
+# Runs in the `edge` stack (deploy/edge/compose.yml); static bundles are rsynced
+# by the deploy workflow to /srv/klopino/static/{prod,staging}/{web,site}
+# (mounted read-only at /srv/static). API hosts proxy to the app stacks' pinned
+# container names over the shared `klopino-edge` network.
+{
+	email ops@klopino.example
+	# HTTP/3 OFF (2026-08-23): QUIC through Docker's UDP userland proxy breaks
+	# after a container recreate → Chrome ERR_QUIC_PROTOCOL_ERROR on every host
+	# instead of a silent h2 fallback. h1+h2 only; no Alt-Svc h3 is advertised.
+	servers {
+		protocols h1 h2
+	}
+}
+
+# Security headers for static hosts (the API sets its own via helmet).
+(security_headers) {
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		X-Content-Type-Options nosniff
+		X-Frame-Options DENY
+		Referrer-Policy strict-origin-when-cross-origin
+		-Server
+	}
+}
+
+# Marketing site (apps/website: react-router prerender, ssr:false → build/client).
+# Clean URLs: /partneri → /partneri/index.html or /partneri.html; unknown paths
+# fall back to the SPA shell; `.data` turbo-stream files must be served as such.
+(static_site) {
+	root * {args[0]}
+	import security_headers
+	encode zstd gzip
+	@data path *.data
+	header @data Content-Type text/x-script.turbo-stream
+	try_files {path} {path}/index.html {path}.html /__spa-fallback.html
+	file_server
+}
+
+# Venue/admin panel (apps/web: Vite SPA with BrowserRouter).
+(spa) {
+	root * {args[0]}
+	import security_headers
+	encode zstd gzip
+	try_files {path} /index.html
+	file_server
+}
+
+(api_proxy) {
+	reverse_proxy {args[0]}:3000
+}
+
+# ---- production ----
+klopino.example {
+	import static_site /srv/static/prod/site
+}
+
+www.klopino.example {
+	redir https://klopino.example{uri} permanent
+}
+
+admin.klopino.example {
+	import spa /srv/static/prod/web
+}
+
+api.klopino.example {
+	import api_proxy klopino-prod-api
+}
+
+# ---- staging ----
+staging.klopino.example {
+	import static_site /srv/static/staging/site
+}
+
+admin.staging.klopino.example {
+	import spa /srv/static/staging/web
+}
+
+api.staging.klopino.example {
+	import api_proxy klopino-staging-api
+}
+
+# ---- ops ----
+status.klopino.example {
+	reverse_proxy uptime-kuma:3001
+}

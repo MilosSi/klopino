@@ -1,0 +1,10 @@
+{
+  "language": "Jezik",
+  "save": "Sačuvaj",
+  "cancel": "Otkaži",
+  "loading": "Učitavanje…",
+  "errorFallback": {
+    "message": "Nešto je pošlo naopako. Osveži stranicu.",
+    "reload": "Osveži stranicu"
+  }
+}

@@ -1,0 +1,42 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# build output
+dist/
+build/
+*.tsbuildinfo
+
+# react-router generated types (apps/website)
+.react-router/
+
+# turborepo
+.turbo/
+
+# test / coverage
+coverage/
+
+# env
+.env
+.env.*
+!.env.example
+!.env.test.example
+
+# logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# editor / OS
+.DS_Store
+.idea/
+*.local
+
+# brainstorming visual companion
+.superpowers/
+.playwright-libs/
+apps/e2e/test-results/
+apps/e2e/playwright-report/
+
+# WSL download metadata
+*:Zone.Identifier

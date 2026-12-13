@@ -1,0 +1,1 @@
+ALTER TABLE "offer_templates" ADD CONSTRAINT "offer_templates_auto_needs_days" CHECK ("offer_templates"."publish_mode" = 'MANUAL' or cardinality("offer_templates"."days_of_week") >= 1);

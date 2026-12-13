@@ -1,0 +1,31 @@
+# S2 — the happy path: reserve → code visible → swipe "Preuzeo/la sam" →
+# "Prijatno!" → history shows PREUZETO. Permissions pre-granted (GPS swipe).
+appId: app.klopino.mobile
+---
+- launchApp:
+    clearState: true
+    permissions:
+      all: allow
+- runFlow:
+    file: _login.yaml
+    env:
+      EMAIL: 'm-s2@primer.test'
+- extendedWaitUntil:
+    visible: 'Maestro S2 pekara'
+    timeout: 20000
+- tapOn: 'Maestro S2 pekara'
+- tapOn: 'Rezerviši kesu'
+- extendedWaitUntil:
+    visible:
+      id: 'reservation-code'
+    timeout: 15000
+- swipe:
+    from:
+      id: 'swipe-collect'
+    direction: RIGHT
+- extendedWaitUntil:
+    visible: 'Prijatno!'
+    timeout: 20000
+- tapOn: 'Hvala'
+- tapOn: 'Istorija'
+- assertVisible: 'Preuzeto'

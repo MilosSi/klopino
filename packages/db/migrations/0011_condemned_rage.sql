@@ -1,0 +1,1 @@
+ALTER TABLE "disputes" ADD COLUMN "buyer_description" text;

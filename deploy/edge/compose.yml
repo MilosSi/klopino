@@ -1,0 +1,39 @@
+# deploy/edge/compose.yml — shared edge stack (ONE per server, not per env):
+# Caddy (auto-TLS, static files, reverse proxy) + Uptime Kuma (status page).
+# Lives at /srv/klopino/edge on the server; `docker compose up -d`.
+# The `klopino-edge` network is created by deploy/server/bootstrap.sh; the app
+# stacks (deploy/app/compose.yml) attach their `api` container to it.
+name: klopino-edge
+
+services:
+  caddy:
+    image: caddy:2
+    container_name: klopino-edge-caddy
+    restart: unless-stopped
+    ports:
+      - '80:80'
+      - '443:443'
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - /srv/klopino/static:/srv/static:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    networks: [edge]
+
+  uptime-kuma:
+    image: louislam/uptime-kuma:1
+    container_name: klopino-edge-uptime-kuma
+    restart: unless-stopped
+    volumes:
+      - kuma_data:/app/data
+    networks: [edge]
+
+volumes:
+  caddy_data: {}
+  caddy_config: {}
+  kuma_data: {}
+
+networks:
+  edge:
+    external: true
+    name: klopino-edge
